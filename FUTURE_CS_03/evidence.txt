@@ -1,0 +1,577 @@
+Collected: 2026-12-29T13:34:13.152666+05:30
+
+##### TASK 3: API
+
+=== GET https://jsonplaceholder.typicode.com/users 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/users
+Date: Tue, 29 Dec 2026 08:04:44 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MtCGqhcv6u9rvS2P4GcR2F%2FSb3ZxvzKejlILb%2FeyN4%2FKTyOLuCezwiT3ptRp27fxgV6WXI%2F79vTFeVYqi%2FZ1Zv4RGXgtk%2FTb7lCXOTGorgrOOZfNYg5uWddhDwq%2FTt%2Fy38X%2B%2F5eXYr08pEvmvx3FcxfqNEvv1HORp0Ta"}]}
+etag: W/"160d-1eMSsxeJRfnVLRBmYJSbCiJZ1qQ"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599991
+x-ratelimit-reset: 1790812826
+Age: 26696
+cf-cache-status: HIT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=7,cfOrigin;dur=0
+Server: cloudflare
+CF-RAY: a7174bb09bcc1afa-AMS
+alt-svc: h3=":443"; ma=86400
+
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howel
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:45 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27823
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=7,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Db%2BvLk36%2FOQNhoHCHLUseVYMTOZdlyLO8iev6N8gXtgQiTuLViHMOoAr4euVdIVfwYzsdG6cJInNOJ9bhEfTAj3wVY8QqbgUe55x7xrxWM9HCUZ%2FmyG1o%2FS6FoHqEz6ztld%2FTgdlfcL44QoA3pR2pT3hwG4jy%2FvqbjA4"}]}
+Server: cloudflare
+CF-RAY: a7174bb5386b9f8d-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/users/2 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/users/2
+Date: Tue, 29 Dec 2026 08:04:45 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 509
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"1fd-XTG63SYhaP/Uo6/vgmARnL3rpBk"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3598977
+x-ratelimit-reset: 1793069942
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 19225
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=7,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=R3RRALWLNlJvihawD5wfBrG0U0Wc7LhlkyhqcQMoBl8fzHNjBrojxP8YiNLPzvWi93ruJ5mSr7yzpZImH63F3LWEYtZ1cmAwg88GxScarhuA4mRa3BWmFziWQZk1SihuE9gmSVBxhNz6CNvu9skg5JPqjDlxfwIYJkP%2B"}]}
+Server: cloudflare
+CF-RAY: a7174bba5c7f9fbd-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "id": 2,
+  "name": "Ervin Howell",
+  "username": "Antonette",
+  "email": "Shanna@melissa.tv",
+  "address": {
+    "street": "Victor Plains",
+    "suite": "Suite 879",
+    "city": "Wisokyburgh",
+    "zipcode": "90566-7771",
+    "geo": {
+      "lat": "-43.9509",
+      "lng": "-34.4618"
+    }
+  },
+  "phone": "010-692-6593 x09125",
+  "website": "anastasia.net",
+  "company": {
+    "name": "Deckow-Crist",
+    "catchPhrase": "Proactive didactic contingency",
+    "bs": "synergize scalable supply-chains"
+  }
+}
+
+=== GET https://jsonplaceholder.typicode.com/nothing-here 
+Status: 404
+Final URL: https://jsonplaceholder.typicode.com/nothing-here
+Date: Tue, 29 Dec 2026 08:04:46 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1798535041
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: EXPIRED
+Server-Timing: cfCacheStatus;desc="EXPIRED"
+Server-Timing: cfEdge;dur=117,cfOrigin;dur=11
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vXhU5E7TPv5X%2BQ19q7Exgpzmkw%2F3uFdwhdvY2FZFTAeLFZF8Ro0AKSHXv0RhBUOw9X1PHX5UPxPQoYnoiDof7nqbAUyXkBKwMIyJo%2BpVIjBb8FvX1Mu1hw2TcClcGWMsCqcwYRDsXJ1RomPRJB96wEuZb7zNNh2DIjlZ"}]}
+Server: cloudflare
+CF-RAY: a7174bbf49346652-AMS
+alt-svc: h3=":443"; ma=86400
+
+{}
+
+=== POST https://jsonplaceholder.typicode.com/posts {"userId": -1, "title": ""}
+Status: 201
+Final URL: https://jsonplaceholder.typicode.com/posts
+Date: Tue, 29 Dec 2026 08:04:47 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 46
+Connection: close
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"2e-TGaMzEsK+HE1hwSGGLEZAnDSMQ4"
+expires: -1
+location: https://jsonplaceholder.typicode.com/posts/101
+pragma: no-cache
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599998
+x-ratelimit-reset: 1798535041
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=9,cfOrigin;dur=258
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Je8Sd2UsRCOuIUV8Kb2HaxczFSNvCoXM%2FdW8Y8JTE%2FDs7tjqLBioBIOgxrwByHY%2BXA%2FYYr4FmV%2FfnUtK5br%2FNeQONWvuWbXiKnxaJgEdCHCW1H4NCx7iycPH9Bqw0HoyZ2bsWx5c%2Ba9tEAjiq1rZlitYFllIPPBkADZ6"}]}
+Server: cloudflare
+CF-RAY: a7174bc3dcbc9fb4-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": -1,
+  "title": "",
+  "id": 101
+}
+
+=== 10 quick requests (rate limit check)
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:48 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27827
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=bOD2U%2FEJlYdfanAMeTpQiGWducF9VL5byqTDIqdFzH8XLHjWnZ6qsNyp5HkwA0hWiUtVK%2FA1LndaLpEATkS1j%2BDvnEMCBB8RPnQ1%2BYgy5IRao3JoHBF5bE8RdKgIiVZqdxVonozByA%2FJtPfBx56LG1lozs0YlPfUf6TU"}]}
+Server: cloudflare
+CF-RAY: a7174bcb0d6fffe7-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27827
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=6,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RM1ChsuCgsp%2Bxokj%2FMBLqK9yMdY%2FOiA%2BNq5EHJ6xxVo5DvpXSxRmKw6htg%2BrlVZV0%2BxSA7lK2msvV%2FLE9PIsxCzw385n94E4z0OHq4bD6H72DrYdq3kiEg0MIBA1z2f%2FDdkZxyqObMMHFRhLqGrhz6yxJrlbT%2B7%2FT%2B9n"}]}
+Server: cloudflare
+CF-RAY: a7174bd03a86df76-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27828
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=6,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3BxAjPzGecLnTs9c5%2B9dST9S%2F6NVJ6sIT1iTWQQjbuKT5BczlsXUQ6t17E6356ouMzb4b7xobBADlujh3MfdzHfXGrzNL7bRgYV7psGKVc5bntrzpTDnOYo0BclIsUTGk9basZ6j4BI2t6TtONywoHsPjyCDgZX7gOcx"}]}
+Server: cloudflare
+CF-RAY: a7174bd54d8b8b46-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27829
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=95KzHun3O%2FmEGQklr0KaS3wbPYVx8q8iDNy27i6FPIbmnAGqKFh1vZDWHXasZMvqzBZMsppaYc%2B8FiW77nDZ8bkn3Sdl8G8NjnhTzr4gxZ%2BNpNIdZBAyvqyPFA9kdmbkmdsYETKGeYwqhaGC5Bhj0ZYpCzpfzgm2w78u"}]}
+Server: cloudflare
+CF-RAY: a7174bd99f65ad9f-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27830
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EOPl4v4BJhp492ZBMBrZXYRSEGbcSa097mFUs0t0euDHViXcvqx2imBYbj4eI3npK5vLPiSbbVrob9R%2B1Pnb7SAQyzvG5JX8%2Ffgj%2BvsdAIKiUhwS2ZSv%2BqhBTSFiDe8Xa3s1FZTLKWWc2q3lZDhfh1t8BNRs8W0CfiKO"}]}
+Server: cloudflare
+CF-RAY: a7174bdeaf48d8d0-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:52 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27831
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rjgurnUo0xLj3mCqPF0zgMVoKJc%2BOrzZ4UARZf1eGT954xDd1KXc%2Fl%2BKQCf6xQXl9TW0M2xbHCyph6EbzNLU83U39ACecGmyXjqU9VWYIrd7xnzNTuEAFvQjHwUNnQhetEbCB8YoGwglMaBFR%2FoLuMMVvpF38pL8MZER"}]}
+Server: cloudflare
+CF-RAY: a7174be44c87fea4-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:53 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27831
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7cXR8jDXzsMeH50oNIOqMFX19l4YePmKr2nYk4Ah%2F1bfAM2DlwpznbRRyYrO4pHIU%2FvCEpx9yC%2FFgfCmwXfxRJ%2B1h6pvCEGGKapYNmvF%2Be8sLBVx89FnmVp86kWzozkiybtHWq3JEHAMuDc5dj23sT6w0qtK3XbABcrI"}]}
+Server: cloudflare
+CF-RAY: a7174be93d86d4ca-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:54 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27832
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=4BdvvNTT7tvfPp0P8RsyiRwR1KXS79LA%2BTZ4YHKg0W2%2FE28rhcew903G23qMdehKjvzlR%2BImc0S5Zj7guBXRRtwc34x1l5prrpjL4DeHYK%2FGlsIlke3%2FftMRjcnrQ3wiWPf4X9NkY9gAnGnMAspGMUKAL40h%2ByvqeS%2BF"}]}
+Server: cloudflare
+CF-RAY: a7174bee48f0fc46-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:54 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27833
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=6,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YDj3Y9D2OIO0cgdIsqDE4dr3UgSM%2Fgi9fVB2T8GquQir44MixYFbISDr9guTClHiSFqbczEI1thRBi1QA9c6ZPurLCh85WQr7eOnQh1iq23otY2sLwACarbGBzKpHmnU5JiKbbgHzlwF8aMt4euE1Ihq8CMUFXyUXBto"}]}
+Server: cloudflare
+CF-RAY: a7174bf2780b0e2f-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+=== GET https://jsonplaceholder.typicode.com/posts/1 
+Status: 200
+Final URL: https://jsonplaceholder.typicode.com/posts/1
+Date: Tue, 29 Dec 2026 08:04:55 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 292
+Connection: close
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"124-yiKdLzqO5gfBrJFrcdJ8Yq0LGnU"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599544
+x-ratelimit-reset: 1791949795
+Accept-Ranges: bytes
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 27834
+cf-cache-status: HIT
+Server-Timing: cfCacheStatus;desc="HIT"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=0
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=W1s3AKo9ojQITnGThrPTHCmdCj6zwXoGkknh8XDFkwvNnTMayCn%2BoDYNFc%2FjrvhhvWXKe8axHKv2R2gZKhebl59j4ux1kLbWdxOv5qgTWAaW86TQ2jJU0UDZbY%2F22v8yHxlBolQmNpyFe4p0mksDacu9qwpVHzNa0bfA"}]}
+Server: cloudflare
+CF-RAY: a7174bf83bbbf54c-AMS
+alt-svc: h3=":443"; ma=86400
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+[200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+
+Saved evidence.txt

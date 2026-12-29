@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phishing Detection and Awareness Report</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:800px;margin:auto;padding:20px;color:#182230}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ddd;padding:6px;text-align:left}pre{background:#f2f4f7;padding:12px;white-space:pre-wrap}h3 span{color:#fff;font-size:12px;padding:3px 8px;border-radius:10px}section{break-inside:avoid}</style></head><body>
+<h1>Phishing Email Detection and Awareness Report</h1><p>Task 2 · Cyber Security track · Kabilesh</p>
+<p><i>All samples are constructed for training, using reserved .example domains and defanged links. Header results are illustrative, not captured from real mail.</i></p>
+<h2>Executive summary</h2><p>Five constructed emails were classified as 3 Phishing, 1 Suspicious and 1 Safe. Passing SPF, DKIM and DMARC did not make a message trustworthy.</p><h2>Objectives</h2><ul><li>Identify phishing indicators</li><li>Classify emails as Safe, Suspicious or Phishing</li><li>Explain techniques in plain language</li><li>Give user awareness guidelines</li></ul><h2>Tools</h2><p>Email header analysis, browser tools</p><h2>Summary</h2><p>Of 5 samples: 3 phishing, 1 suspicious, 1 safe.</p><table><tr><th>Sample</th><th>Verdict</th><th>Risk</th></tr><tr><td><a href="#s1">1. Password expiry</a></td><td style="color:#b42318"><b>Phishing</b></td><td>High</td></tr><tr><td><a href="#s2">2. Unpaid invoice</a></td><td style="color:#b42318"><b>Phishing</b></td><td>High</td></tr><tr><td><a href="#s3">3. CEO gift cards</a></td><td style="color:#b42318"><b>Phishing</b></td><td>High</td></tr><tr><td><a href="#s4">4. Shared document</a></td><td style="color:#b54708"><b>Suspicious</b></td><td>Medium</td></tr><tr><td><a href="#s5">5. Monthly newsletter</a></td><td style="color:#067647"><b>Safe</b></td><td>Low</td></tr></table>
+<h2>Method</h2><ol><li>Check the sender's full address and Reply-To.</li><li>Read SPF, DKIM and DMARC results.</li><li>Inspect links without opening them, and attachment names.</li><li>Look for urgency, secrecy, money or password requests.</li><li>Classify: clear malicious intent = Phishing; unverified warning signs = Suspicious; none = Safe.</li></ol>
+<h2>Analysis</h2><section id="s1"><h3>1. Password expiry <span style="background:#b42318">Phishing · High risk</span></h3>
+<pre>From: IT Helpdesk &lt;admin@examp1e-corp.example&gt;
+Reply-To: reset@mailbox-check.example
+Authentication: SPF fail · DKIM none · DMARC fail
+Subject: URGENT: Password expires in 2 hours
+
+Dear user, your password expires today. Verify now or lose access.
+hxxp://examp1e-corp[.]example/login</pre><b>Indicators</b><ul><li>Look-alike domain: digit 1 replaces letter l</li><li>Reply-To goes to an unrelated domain</li><li>SPF and DMARC fail</li><li>Two-hour deadline, generic greeting</li></ul>
+<p><b>Technique:</b> Credential harvesting: a fake login page collects the password.<br><b>Action:</b> Do not click. Report to IT. If a password was entered, change it and sign out all sessions.</p></section><section id="s2"><h3>2. Unpaid invoice <span style="background:#b42318">Phishing · High risk</span></h3>
+<pre>From: Accounts &lt;billing@vendor-pay.example&gt;
+Reply-To: billing@vendor-pay.example
+Authentication: SPF pass · DKIM pass · DMARC pass
+Subject: Overdue invoice 4471
+
+Please open the attached file and enable content to view the invoice.
+Attachment: Invoice_4471.pdf.exe</pre><b>Indicators</b><ul><li>Double extension hides a program</li><li>Asks to enable content</li><li>Unknown vendor, no order reference</li><li>Authentication passes: it only proves the sending domain, not honesty</li></ul>
+<p><b>Technique:</b> Malware delivery through a disguised attachment.<br><b>Action:</b> Do not open. Report and delete. If opened, disconnect the device and call IT.</p></section><section id="s3"><h3>3. CEO gift cards <span style="background:#b42318">Phishing · High risk</span></h3>
+<pre>From: Managing Director &lt;md.office@freemail.example&gt;
+Reply-To: md.office@freemail.example
+Authentication: SPF pass · DKIM pass · DMARC pass
+Subject: Quick favour
+
+I am in a meeting. Buy gift cards and send me the codes. Keep this private.
+No link</pre><b>Indicators</b><ul><li>Executive name on a free mail address</li><li>Gift card request</li><li>Secrecy and urgency</li><li>No link or attachment, so filters may miss it</li></ul>
+<p><b>Technique:</b> Business email compromise: impersonating authority to get money.<br><b>Action:</b> Confirm by phone on a known number. Never send codes by email.</p></section><section id="s4"><h3>4. Shared document <span style="background:#b54708">Suspicious · Medium risk</span></h3>
+<pre>From: Docs Share &lt;notify@docs-share.example&gt;
+Reply-To: notify@docs-share.example
+Authentication: SPF pass · DKIM none · DMARC none
+Subject: A file was shared with you
+
+A colleague shared &#x27;Salary_Review&#x27;. Sign in to view.
+hxxps://docs-share[.]example/s/9f2k</pre><b>Indicators</b><ul><li>Sender does not name the colleague</li><li>Curiosity bait (salary)</li><li>No DKIM or DMARC</li><li>Sign-in needed on an unfamiliar site</li></ul>
+<p><b>Technique:</b> Possible credential lure. Not proven without checking the link.<br><b>Action:</b> Ask the colleague directly. Open shared files from your own drive, not the email.</p></section><section id="s5"><h3>5. Monthly newsletter <span style="background:#067647">Safe · Low risk</span></h3>
+<pre>From: HR Team &lt;hr@example-corp.example&gt;
+Reply-To: hr@example-corp.example
+Authentication: SPF pass · DKIM pass · DMARC pass
+Subject: December newsletter
+
+Holiday calendar and updates are on the intranet, under HR.
+No link</pre><b>Indicators</b><ul><li>Correct company domain</li><li>All authentication checks pass</li><li>No request for passwords, money or urgency</li></ul>
+<p><b>Technique:</b> None detected.<br><b>Action:</b> No action needed.</p></section>
+<h2>Prevention guidelines</h2><h3>Users</h3><ul><li>Pause on urgent or secret requests.</li><li>Type known site addresses yourself.</li><li>Verify payment requests by phone.</li><li>Report suspicious mail, even after clicking.</li></ul>
+<h3>Organisation</h3><ul><li>Enforce SPF, DKIM and DMARC.</li><li>Use phishing-resistant multi-factor authentication.</li><li>Block executable attachments and tag external mail.</li><li>Run regular awareness training and provide a report button.</li></ul><h2>Incident response: if someone clicked</h2><ul><li>Disconnect the device if a file was opened</li><li>Change the password from a clean device and end active sessions</li><li>Tell IT, with the original email</li><li>Check mail forwarding rules and account activity</li><li>Contact the bank at once if money or card details were sent</li></ul><h2>Quick awareness checklist</h2><table><tr><th>Check</th><th>Ask yourself</th></tr><tr><td>Sender</td><td>Is the full address correct?</td></tr><tr><td>Request</td><td>Does it ask for money, codes or passwords?</td></tr><tr><td>Pressure</td><td>Is it urgent or secret?</td></tr><tr><td>Link</td><td>Where does it really go?</td></tr><tr><td>Attachment</td><td>Was I expecting it?</td></tr></table><h2>Limitations</h2><p>The samples and header results are constructed for training. Real detection also needs full headers and safe link analysis.</p><h2>Conclusion</h2><p>Technical filters and user habits work together. Verifying unusual requests through a second channel stops many attacks.</p><h2>References</h2><ul><li>CISA phishing guidance: https://www.cisa.gov</li><li>Anti-Phishing Working Group: https://apwg.org</li></ul></body></html>

@@ -1,0 +1,98 @@
+Collected: 2026-12-29T13:34:13.152666+05:30
+
+##### TASK 1: WEBSITE
+
+=== GET http://demo.testfire.net/ 
+Status: 200
+Final URL: http://demo.testfire.net/
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=580CB162B144C6FC3E659C15A0C2A793; Path=/; HttpOnly
+Content-Type: text/html;charset=ISO-8859-1
+Transfer-Encoding: chunked
+Date: Tue, 29 Dec 2026 08:04:13 GMT
+Connection: close
+
+
+
+
+
+
+
+ 
+    
+
+ 
+
+<!-- BEGIN HEADER -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" >
+
+
+
+<head>
+        <title>Altoro Mutual</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+  <link href="/style.css" rel="stylesheet" type="text/css" />
+</head>
+<body style="margin-top:5px;">
+
+<div id="header" style="margin-bottom:5px; width: 99%;">
+  <form id="frmSearch" method="get" action="/search.jsp">
+          <table width="100%" border="0" cellpadding
+
+=== GET http://demo.testfire.net/login.php 
+Status: 404
+Final URL: http://demo.testfire.net/login.php
+Server: Apache-Coyote/1.1
+Set-Cookie: JSESSIONID=4DE33412CCDD516E0E047C65540C1125; Path=/; HttpOnly
+Content-Type: text/html;charset=ISO-8859-1
+Content-Length: 6821
+Date: Tue, 29 Dec 2026 08:04:13 GMT
+Connection: close
+
+
+
+
+ 
+    
+
+ 
+
+<!-- BEGIN HEADER -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" >
+
+
+
+<head>
+        <title>Altoro Mutual</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+  <link href="/style.css" rel="stylesheet" type="text/css" />
+</head>
+<body style="margin-top:5px;">
+
+<div id="header" style="margin-bottom:5px; width: 99%;">
+  <form id="frmSearch" method="get" action="/search.jsp">
+          <table width="100%" border="0" cellpadding="0
+
+=== GET https://demo.testfire.net/ 
+ERROR: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>
+
+=== nmap -sV
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-29 13:34 +0530
+Nmap scan report for demo.testfire.net (65.61.137.117)
+Host is up (0.16s latency).
+Other addresses for demo.testfire.net (not scanned): 64:ff9b::413d:8975
+Not shown: 96 filtered tcp ports (no-response)
+PORT     STATE  SERVICE   VERSION
+80/tcp   open   http      Apache Tomcat/Coyote JSP engine 1.1
+443/tcp  open   ssl/http  Apache Tomcat/Coyote JSP engine 1.1
+8080/tcp open   http      Apache Tomcat/Coyote JSP engine 1.1
+8443/tcp closed https-alt
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 27.66 seconds
+
+
